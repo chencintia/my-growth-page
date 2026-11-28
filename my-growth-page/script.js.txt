@@ -1,0 +1,7 @@
+const form = document.getElementById('msgForm');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  const name = document.getElementById('name').value;
+  alert(`感谢留言 ${name}！消息已收到（前端模拟）`);
+  form.reset();
+})

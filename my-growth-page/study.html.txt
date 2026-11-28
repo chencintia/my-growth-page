@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学习记录</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href=" ">首页</a >
+  <a href="study.html" class="active">学习记录</a >
+  <a href="project.html">项目&联系</a >
+</nav>
+<div class="container">
+  <h1>📖 学习记录</h1>
+  <div class="log-item">
+    <h3>2026.10 C语言基础：分支循环与数组</h3>
+    <p>学习内容：变量、if-else、for/while循环、一维数组。</p >
+    <p>遇到问题：数组下标越界，程序随机崩溃。</p >
+    <p>解决方式：增加打印中间变量，定位错误下标；目前已经可以规避简单越界。</p >
+  </div>
+  <div class="log-item">
+    <h3>2026.11 函数与指针</h3>
+    <p>学习内容：自定义函数、指针变量、指针操作字符串。</p >
+    <p>遇到问题：野指针访问导致程序闪退。</p >
+    <p>解决方式：使用前判断指针是否为NULL；复杂多级指针还需要练习。</p >
+  </div>
+  <div class="log-item">
+    <h3>2026.11 结构体与文件读写</h3>
+    <p>学习内容：struct结构体、fopen/fwrite/fread 文件操作。</p >
+    <p>遇到问题：修改数据后，文件覆盖写入逻辑容易出错。</p >
+    <p>现状：基础读写可以完成，异常处理还不完善。</p >
+  </div>
+
+  <h1>🛠️ 技能展示</h1>
+  <ul>
+    <li>C语言：完成学生成绩统计、学生信息管理小程序，独立调试指针、数组类bug</li>
+    <li>HTML/CSS：搭建本个人主页，实现多页面导航与排版</li>
+    <li>Git：管理代码仓库，编写README，提交版本记录</li>
+  </ul>
+</div>
+</body>
+</html>
